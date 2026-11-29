@@ -15,7 +15,7 @@
 profile 0
 
 #$ INCLUDE: presets/2026.6/tune/defaults.txt
-#$ INCLUDE: presets/4.5/filters/defaults.txt
+#$ INCLUDE: presets/2026.6/filters/defaults.txt
 
 # -- Simplified tuning baseline --
 # Calibrated to the tested MOTUS configuration:
