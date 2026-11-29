@@ -43,7 +43,7 @@ set feedforward_jitter_factor = 8
 
 # -- Filters --
 #$ OPTION BEGIN (CHECKED): FILTERS RECOMMENDED FOR CLEAN BUILD
-    #$ INCLUDE: presets/4.5/filters/defaults.txt
+    #$ INCLUDE: presets/2026.6/filters/defaults.txt
     # Keep disabled D-term slider state sane if the user later re-enables the slider.
     set simplified_dterm_filter = OFF
     set simplified_dterm_filter_multiplier = 100
